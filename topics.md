@@ -1193,7 +1193,7 @@
 - [mxschmitt/playwright-go](https://github.com/mxschmitt/playwright-go) - Playwright for Go a browser automation library to control Chromium, Firefox and WebKit with a single API.
 - [zen-browser/desktop](https://github.com/zen-browser/desktop) - Welcome to a calmer internet
 - [gorhill/uBlock](https://github.com/gorhill/uBlock) - uBlock Origin - An efficient blocker for Chromium and Firefox. Fast and lean.
-- [daijro/camoufox](https://github.com/daijro/camoufox) - 🦊 Anti-detect browser
+- [daijro/camoucat](https://github.com/daijro/camoucat) - 🐱 Anti-detect browser based on Mozilla's Firefox
 
 ## flask 
 
@@ -1841,6 +1841,7 @@
 
 ## linux 
 
+- [x86sim/x86sim](https://github.com/x86sim/x86sim) - Run Apple's iOS Simulator on a regular Linux PC, no Mac required. Boots the real iOS 27 simulator by translating it on the fly, with graphics on your GPU.
 - [21stware/bowel](https://github.com/21stware/bowel) - Native mihomo (Clash Meta) client for macOS, Windows, Linux & Android: GPU-rendered Go UI, no Electron or WebView. Rules, TUN, gateway mode, CLI/TUI and a built-in MCP server.
 - [DejavuMoe/Pail](https://github.com/DejavuMoe/Pail) - Cross-platform desktop manager for S3-compatible object storage: Amazon S3, MinIO, Cloudflare R2, VersityGW, Wasabi and other services that speak the S3 API.
 - [anomalyco/hex](https://github.com/anomalyco/hex) - Local voice dictation for mac, windows and linux
@@ -2418,6 +2419,7 @@
 
 ## others 
 
+- [huacnlee/cargo](https://github.com/huacnlee/cargo) - A fork of Cargo tuned for fast local builds and a bounded disk footprint
 - [huami1314/WCLab](https://github.com/huami1314/WCLab) - 微信实验室：在 iPhone 上开关微信灰度实验，不注入、不重签、不越狱
 - [iebb/Rindt](https://github.com/iebb/Rindt) - Rindt：无忧行号码的 iOS/Android 第三方客户端；Jochen：自建短信与来电转发服务器（Telegram、Bark、iOS CallKit 推送）
 - [moluncn/mavo](https://github.com/moluncn/mavo) - 原生 macOS 菜单栏蜂窝助手：让 QDC507 模块提供蜂窝上网、短信与语音通话，支持热插拔、网络优先级、系统通知和 SIM 信息。
