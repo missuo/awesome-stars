@@ -15,7 +15,6 @@
 - [Dart](#dart)
 - [Dockerfile](#dockerfile)
 - [Elixir](#elixir)
-- [Fluent](#fluent)
 - [Go](#go)
 - [HTML](#html)
 - [Java](#java)
@@ -127,6 +126,7 @@
 
 ## C++ 
 
+- [everettjf/carryseed](https://github.com/everettjf/carryseed) - iOS user space on Apple Silicon Mac, no CPU emulation. An independent fork of iDroid, with thanks to its authors.
 - [tiann/iDroid](https://github.com/tiann/iDroid) - Open an app. You're in iOS.
 - [Niko1221/Strata](https://github.com/Niko1221/Strata) - Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.
 - [jwise/HoRNDIS](https://github.com/jwise/HoRNDIS) - Android USB tethering driver for Mac OS X
@@ -194,10 +194,6 @@
 
 - [teslamate-org/teslamate](https://github.com/teslamate-org/teslamate) - A self-hosted data logger for your Tesla  🚘 [main maintainer=@JakobLichterfeld]
 
-## Fluent 
-
-- [qarmin/czkawka](https://github.com/qarmin/czkawka) - Multi functional app to find duplicates, empty folders, similar images etc.
-
 ## Go 
 
 - [SukkaW/hikyaku](https://github.com/SukkaW/hikyaku) - A high-performance multiplexing proxy that stays lightning fast and highly reliable everywhere, from fiber broadband to lossy in-flight Wi-Fi.
@@ -230,7 +226,7 @@
 - [NetworkCats/Merged-IP-Data](https://github.com/NetworkCats/Merged-IP-Data) - A free MMDB IP database, updated daily, with geolocation, ASN, and VPN/proxy detection merged from multiple sources.
 - [SagerNet/sing-tun](https://github.com/SagerNet/sing-tun) - Simple transparent proxy library
 - [multica-ai/multica](https://github.com/multica-ai/multica) - The team workspace for coding agents. Connect Antigravity, Claude Code, Codex, and more to one shared board. Self-hostable.
-- [openai/openai-cli](https://github.com/openai/openai-cli) - Official CLI for the OpenAI API
+- [openai/openai-cli](https://github.com/openai/openai-cli) - Install and use the official OpenAI command-line tool for Responses, structured outputs, images, speech, and shell workflows.
 - [zackpollard/frameio-immich-relay](https://github.com/zackpollard/frameio-immich-relay) - Self-hosted relay: Frame.io Camera-to-Cloud uploads → Immich. Webhook-driven, SHA-1 dedup, delete-after-ingest.
 - [TencentCloud/CubeSandbox](https://github.com/TencentCloud/CubeSandbox) - Instant, Concurrent, Secure & Lightweight Sandbox for AI Agents.
 - [GALIAIS/Notion2API](https://github.com/GALIAIS/Notion2API) - 
@@ -1116,6 +1112,7 @@
 - [TheWaWaR/simple-http-server](https://github.com/TheWaWaR/simple-http-server) - Simple http server in Rust (Windows/Mac/Linux)
 - [cloudflare/pingora](https://github.com/cloudflare/pingora) - A library for building fast, reliable and evolvable network services.
 - [miantiao-me/cloudflare-worker-image](https://github.com/miantiao-me/cloudflare-worker-image) - 使用 Cloudflare Worker + Container 处理图片, 依赖 Photon，支持缩放、剪裁、水印、滤镜等功能。
+- [qarmin/czkawka](https://github.com/qarmin/czkawka) - Multi functional app to find duplicates, empty folders, similar images etc.
 - [google/magika](https://github.com/google/magika) - Fast and accurate AI powered file content types detection
 - [MatthiasGrandl/Loungy](https://github.com/MatthiasGrandl/Loungy) - Loungy is a WIP launcher in the vein of Spotlight, Alfred, Raycast.
 - [rustdesk/rustdesk](https://github.com/rustdesk/rustdesk) - An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer.
@@ -1235,6 +1232,7 @@
 
 ## Swift 
 
+- [mengangs/ipadn](https://github.com/mengangs/ipadn) - iOS App Store IPA downloader & installer (GPL-2.0). Public repo archived at v2.3.5; v2.3.6+ updates & source via Afdian (afdian.com/a/mengangs) & @ipadn_bot; announcements: t.me/ipadn_official
 - [huami1314/WCLab](https://github.com/huami1314/WCLab) - 微信实验室：在 iPhone 上开关微信灰度实验，不注入、不重签、不越狱
 - [moluncn/mavo](https://github.com/moluncn/mavo) - 原生 macOS 菜单栏蜂窝助手：让 QDC507 模块提供蜂窝上网、短信与语音通话，支持热插拔、网络优先级、系统通知和 SIM 信息。
 - [RyoShiori/RecognizeMe](https://github.com/RyoShiori/RecognizeMe) - Unlock your Mac with a glance👀
