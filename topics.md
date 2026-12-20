@@ -85,6 +85,7 @@
 - [electron](#electron)
 - [embedded](#embedded)
 - [emoji](#emoji)
+- [emulator](#emulator)
 - [english](#english)
 - [es6](#es6)
 - [esp32](#esp32)
@@ -415,6 +416,7 @@
 
 ## android 
 
+- [petabyt/fudge](https://github.com/petabyt/fudge) - Alternative WiFi/Bluetooth App for Fujifilm cameras, earbuds, dashcams, and more
 - [tiann/iDroid](https://github.com/tiann/iDroid) - Open an app. You're in iOS.
 - [21stware/bowel](https://github.com/21stware/bowel) - Native mihomo (Clash Meta) client for macOS, Windows, Linux & Android: GPU-rendered Go UI, no Electron or WebView. Rules, TUN, gateway mode, CLI/TUI and a built-in MCP server.
 - [KernelSU-Next/KernelSU-Next](https://github.com/KernelSU-Next/KernelSU-Next) - An advanced Kernel based root solution for Android
@@ -790,6 +792,8 @@
 
 ## cli 
 
+- [maam00/fujikit](https://github.com/maam00/fujikit) - Unofficial, open-source Swift SDK, macOS CLI, and wire protocol spec for Fujifilm X-series cameras (USB C1-C7 slots, BLE backup, Wi-Fi import, in-camera RAW conversion). Not affiliated with FUJIFILM.
+- [iampaulc/open-camera-firmware](https://github.com/iampaulc/open-camera-firmware) - Modular, zero-dependency reverse-engineering & modding toolkit for Panasonic Lumix, Leica, Fujifilm, and Nikon camera firmwares (+200 verified models).
 - [heydeer/slimdeer](https://github.com/heydeer/slimdeer) - Smaller images, same picture. Compress PNGs to PNG or WebP with automatic quality. PNG output is 8–12% smaller than TinyPNG at equal quality on the median image. Command line and browser.
 - [morluto/rea](https://github.com/morluto/rea) - Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools
 - [maksimryabkin/ipatool-sapfix](https://github.com/maksimryabkin/ipatool-sapfix) - Final macOS ipatool HTTP 403/SAP transition build; official fix is in majd/ipatool v2.4.0+.
@@ -1144,6 +1148,10 @@
 ## emoji 
 
 - [Textualize/rich](https://github.com/Textualize/rich) - Rich is a Python library for rich text and beautiful formatting in the terminal.
+
+## emulator 
+
+- [openfugaku/openfugaku-tools](https://github.com/openfugaku/openfugaku-tools) - Fujifilm camera modification tools. DO NOT FLASH CUSTOM FIRMWARE TO YOUR CAMERA WITHOUT DUAL BOOTING FIRST
 
 ## english 
 
@@ -1557,6 +1565,7 @@
 
 ## homebrew 
 
+- [fujihack/fujihack](https://github.com/fujihack/fujihack) - Reverse engineering Fujifilm cameras
 - [aloth/olcli](https://github.com/aloth/olcli) - Overleaf CLI - pull, push, sync, compile LaTeX projects from your terminal. Git remote helper, MCP server for AI agents, and TypeScript library.
 - [momenbasel/PureMac](https://github.com/momenbasel/PureMac) - Free, open-source macOS cleaner. CleanMyMac alternative with zero telemetry. Native SwiftUI, scheduled auto-cleaning, Xcode/Homebrew/system cache cleanup. MIT licensed.
 - [HMAKT99/UnTouchID](https://github.com/HMAKT99/UnTouchID) - Use your phone's Face ID or fingerprint to approve sudo and unlock your Mac. QR pairing, encrypted BLE, Secure Enclave signing — keys never leave your phone. Works with iPhone, Android, Apple Watch, W
@@ -1634,7 +1643,8 @@
 
 ## ios 
 
-- [PlayLoader/PlayLoader](https://github.com/PlayLoader/PlayLoader) - Install SideStore through a Swift Playgrounds app with NO computer!
+- [owngoal-dev/AutoRun](https://github.com/owngoal-dev/AutoRun) - Keep your everyday apps ready.
+- [PlayLoader/PlayLoader](https://github.com/PlayLoader/PlayLoader) - Sideloading through a Swift Playgrounds app!
 - [everettjf/carryseed](https://github.com/everettjf/carryseed) - iOS user space on Apple Silicon Mac, no CPU emulation. An independent fork of iDroid, with thanks to its authors.
 - [mengangs/ipadn](https://github.com/mengangs/ipadn) - iOS App Store IPA downloader & installer (GPL-2.0). Public repo archived at v2.3.5; v2.3.6+ updates & source via Afdian (afdian.com/a/mengangs) & @ipadn_bot; announcements: t.me/ipadn_official
 - [tiann/iDroid](https://github.com/tiann/iDroid) - Open an app. You're in iOS.
@@ -2189,7 +2199,7 @@
 
 - [komari-monitor/komari](https://github.com/komari-monitor/komari) - A simple server monitor tool.
 - [cilium/cilium](https://github.com/cilium/cilium) - eBPF-based Networking, Security, and Observability
-- [ShadowsocksR-Live/overtls](https://github.com/ShadowsocksR-Live/overtls) - A minimalist proxy tunnel for bypassing the GFW.
+- [break-gfw/overtls](https://github.com/break-gfw/overtls) - A minimalist proxy tunnel for bypassing the GFW.
 - [pika-monitor/pika](https://github.com/pika-monitor/pika) - Lightweight probe monitoring — Go + VictoriaMetrics + PostgreSQL/SQLite | Real-time metrics, service checks, tamper protection & security audit
 - [Helicone/helicone](https://github.com/Helicone/helicone) - 🧊 Open source LLM observability platform. One line of code to monitor, evaluate, and experiment. YC W23 🍓
 - [Alice39s/kuma-mieru](https://github.com/Alice39s/kuma-mieru) - A 3rd-party Uptime Kuma monitoring dashboard built on Next.js 16, TypeScript and Recharts.
@@ -2424,6 +2434,10 @@
 
 ## others 
 
+- [PawanOsman/OpenROS](https://github.com/PawanOsman/OpenROS) - Experimental open-source recreation of MikroTik RouterOS: an x86-64 Linux router with a RouterOS-style console, web dashboard and management protocols. Under active development, not for production.
+- [petabyt/libfuji](https://github.com/petabyt/libfuji) - Library to connect to and control Fujifilm cameras (USB, WiFi, BLE)
+- [iampaulc/fujifilm-gfx100s-firmware-tools](https://github.com/iampaulc/fujifilm-gfx100s-firmware-tools) - Fujifilm GFX100S (v2.19) firmware reverse-engineering & Ghidra 12.2 C decompilation
+- [iampaulc/fujifilm-x-s10-firmware-tools](https://github.com/iampaulc/fujifilm-x-s10-firmware-tools) - Fujifilm X-S10 (v3.17) firmware reverse-engineering & Ghidra 12.2 C decompilation
 - [concord-net/concord](https://github.com/concord-net/concord) - 
 - [huacnlee/cargo](https://github.com/huacnlee/cargo) - A fork of Cargo tuned for fast local builds and a bounded disk footprint
 - [huami1314/WCLab](https://github.com/huami1314/WCLab) - 微信实验室：在 iPhone 上开关微信灰度实验，不注入、不重签、不越狱
@@ -2448,7 +2462,7 @@
 - [forcequitOS/worse_query](https://github.com/forcequitOS/worse_query) - A sandbox escape for iOS 26 and 27, again
 - [anomalyco/rune](https://github.com/anomalyco/rune) - Rune: Native UI framework
 - [egoist/mygo-music](https://github.com/egoist/mygo-music) - A native music player you extend with plugins
-- [chris124567/cfsolve](https://github.com/chris124567/cfsolve) - Cloudflare turnstile and challenge page solver in Rust (full reverse, request based)
+- [chris124567/cfsolve](https://github.com/chris124567/cfsolve) - Cloudflare turnstile and challenge page solver in Rust (full reverse, request based) (currently broken, Cloudflare released major update)
 - [SuperTurtleDev/gbl_root_canoe](https://github.com/SuperTurtleDev/gbl_root_canoe) - No TrickyStore on Canoe
 - [Maxwooow/Ricoh-GRMod](https://github.com/Maxwooow/Ricoh-GRMod) - Unofficial modding tool for the Ricoh GR IV Series: import .xmp / .cube presets into Image Control, add custom cut aspect ratios, custom power-off images, and more.
 - [Lakr233/libghostty-spm](https://github.com/Lakr233/libghostty-spm) - 
@@ -3410,6 +3424,9 @@
 
 ## reverse-engineering 
 
+- [fujihack/fujihack](https://github.com/fujihack/fujihack) - Reverse engineering Fujifilm cameras
+- [maam00/fujikit](https://github.com/maam00/fujikit) - Unofficial, open-source Swift SDK, macOS CLI, and wire protocol spec for Fujifilm X-series cameras (USB C1-C7 slots, BLE backup, Wi-Fi import, in-camera RAW conversion). Not affiliated with FUJIFILM.
+- [iampaulc/open-camera-firmware](https://github.com/iampaulc/open-camera-firmware) - Modular, zero-dependency reverse-engineering & modding toolkit for Panasonic Lumix, Leica, Fujifilm, and Nikon camera firmwares (+200 verified models).
 - [bahattinkoc/ipaverse](https://github.com/bahattinkoc/ipaverse) - Download, re-sign, and sideload iOS, iPadOS, macOS, tvOS & visionOS apps without Xcode or Terminal — plus an authorized security-testing toolkit (ATS bypass, Frida injection, static scan, FairPlay dum
 - [librepods-org/librepods](https://github.com/librepods-org/librepods) - AirPods liberated from Apple's ecosystem.
 - [ericc-ch/copilot-api](https://github.com/ericc-ch/copilot-api) - Turn GitHub Copilot into OpenAI/Anthropic API compatible server. Usable with Claude Code!
@@ -3456,7 +3473,7 @@
 - [moltis-org/moltis](https://github.com/moltis-org/moltis) - A secure persistent personal agent server in Rust. One binary, sandboxed execution, multi-provider LLMs, voice, memory, Telegram, WhatsApp, Discord, Teams, and MCP tools. Secure by design, runs on you
 - [nearai/ironclaw](https://github.com/nearai/ironclaw) - IronClaw is an Agent OS focused on privacy, security and extensibility
 - [rust-cross/rust-musl-cross](https://github.com/rust-cross/rust-musl-cross) - Docker images for compiling static Rust binaries using musl-cross
-- [ShadowsocksR-Live/overtls](https://github.com/ShadowsocksR-Live/overtls) - A minimalist proxy tunnel for bypassing the GFW.
+- [break-gfw/overtls](https://github.com/break-gfw/overtls) - A minimalist proxy tunnel for bypassing the GFW.
 - [poem-web/poem](https://github.com/poem-web/poem) - A full-featured and easy-to-use web framework with the Rust programming language.
 - [actix/actix-web](https://github.com/actix/actix-web) - Actix Web is a powerful, pragmatic, and extremely fast web framework for Rust.
 - [tokio-rs/axum](https://github.com/tokio-rs/axum) - HTTP routing and request-handling library for Rust that focuses on ergonomics and modularity
@@ -3520,7 +3537,7 @@
 - [HMAKT99/UnTouchID](https://github.com/HMAKT99/UnTouchID) - Use your phone's Face ID or fingerprint to approve sudo and unlock your Mac. QR pairing, encrypted BLE, Secure Enclave signing — keys never leave your phone. Works with iPhone, Android, Apple Watch, W
 - [Mail-0/Zero](https://github.com/Mail-0/Zero) - Experience email the way you want with Mail0 – the first open source email app that puts your privacy and safety first. Join the discord: https://mail0.link/discord
 - [community-scripts/ProxmoxVE](https://github.com/community-scripts/ProxmoxVE) - Proxmox VE Helper-Scripts (Community Edition)
-- [ShadowsocksR-Live/overtls](https://github.com/ShadowsocksR-Live/overtls) - A minimalist proxy tunnel for bypassing the GFW.
+- [break-gfw/overtls](https://github.com/break-gfw/overtls) - A minimalist proxy tunnel for bypassing the GFW.
 - [bahattinkoc/ipaverse](https://github.com/bahattinkoc/ipaverse) - Download, re-sign, and sideload iOS, iPadOS, macOS, tvOS & visionOS apps without Xcode or Terminal — plus an authorized security-testing toolkit (ATS bypass, Frida injection, static scan, FairPlay dum
 - [voidauth/voidauth](https://github.com/voidauth/voidauth) - Single Sign-On for Your Self-Hosted Universe
 - [pocket-id/pocket-id](https://github.com/pocket-id/pocket-id) - The most user-friendly OpenID Connect Certified™ and OAuth 2.0 provider that lets users sign in to your applications with passkeys.
@@ -3683,7 +3700,8 @@
 
 ## swift 
 
-- [PlayLoader/PlayLoader](https://github.com/PlayLoader/PlayLoader) - Install SideStore through a Swift Playgrounds app with NO computer!
+- [maam00/fujikit](https://github.com/maam00/fujikit) - Unofficial, open-source Swift SDK, macOS CLI, and wire protocol spec for Fujifilm X-series cameras (USB C1-C7 slots, BLE backup, Wi-Fi import, in-camera RAW conversion). Not affiliated with FUJIFILM.
+- [PlayLoader/PlayLoader](https://github.com/PlayLoader/PlayLoader) - Sideloading through a Swift Playgrounds app!
 - [darrylmorley/whatcable](https://github.com/darrylmorley/whatcable) - macOS menu bar app that tells you, in plain English, what each USB-C cable plugged into your Mac can actually do
 - [Kianuni/Erosion-CN](https://github.com/Kianuni/Erosion-CN) - iOS / iPadOS 国行 Apple 智能、eSIM 与 MobileGestalt 系统配置工具箱（中英双语 · 防白苹果安全加固版） | Bootloop-Safe iOS / iPadOS MobileGestalt, Apple Intelligence & eSIM Toolbox (EN/ZH)
 - [zzjcool/krd](https://github.com/zzjcool/krd) - macOS desktop in a terminal pane over SSH: ScreenCaptureKit capture, kitty graphics rendering, no VNC/codec/extra port
