@@ -418,7 +418,7 @@
 ## android 
 
 - [petabyt/fudge](https://github.com/petabyt/fudge) - Alternative WiFi/Bluetooth App for Fujifilm cameras, earbuds, dashcams, and more
-- [tiann/iDroid](https://github.com/tiann/iDroid) - Open an app. You're in iOS.
+- [tiann/iDroid](https://github.com/tiann/iDroid) - Run unmodified iOS natively on Android, in an ordinary app. Also iPadOS, macOS, watchOS and tvOS. No root, no emulation.
 - [21stware/bowel](https://github.com/21stware/bowel) - Native mihomo (Clash Meta) client for macOS, Windows, Linux & Android: GPU-rendered Go UI, no Electron or WebView. Rules, TUN, gateway mode, CLI/TUI and a built-in MCP server.
 - [KernelSU-Next/KernelSU-Next](https://github.com/KernelSU-Next/KernelSU-Next) - An advanced Kernel based root solution for Android
 - [morluto/rea](https://github.com/morluto/rea) - Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools
@@ -1650,7 +1650,7 @@
 - [PlayLoader/PlayLoader](https://github.com/PlayLoader/PlayLoader) - Sideloading through a Swift Playgrounds app!
 - [everettjf/carryseed](https://github.com/everettjf/carryseed) - iOS user space on Apple Silicon Mac, no CPU emulation. An independent fork of iDroid, with thanks to its authors.
 - [mengangs/ipadn](https://github.com/mengangs/ipadn) - iOS App Store IPA downloader & installer (GPL-2.0). Public repo archived at v2.3.5; v2.3.6+ updates & source via Afdian (afdian.com/a/mengangs) & @ipadn_bot; announcements: t.me/ipadn_official
-- [tiann/iDroid](https://github.com/tiann/iDroid) - Open an app. You're in iOS.
+- [tiann/iDroid](https://github.com/tiann/iDroid) - Run unmodified iOS natively on Android, in an ordinary app. Also iPadOS, macOS, watchOS and tvOS. No root, no emulation.
 - [Xplo8E/Liter8](https://github.com/Xplo8E/Liter8) - Tethered iOS 27 jailbreak
 - [ichitaso/Regitela](https://github.com/ichitaso/Regitela) - A file explorer and tweak toolbox for iOS, built on the worse_query sandbox escape.
 - [Kianuni/Erosion-CN](https://github.com/Kianuni/Erosion-CN) - iOS / iPadOS 国行 Apple 智能、eSIM 与 MobileGestalt 系统配置工具箱（中英双语 · 防白苹果安全加固版） | Bootloop-Safe iOS / iPadOS MobileGestalt, Apple Intelligence & eSIM Toolbox (EN/ZH)
@@ -1979,6 +1979,7 @@
 ## macos 
 
 - [everettjf/carryseed](https://github.com/everettjf/carryseed) - iOS user space on Apple Silicon Mac, no CPU emulation. An independent fork of iDroid, with thanks to its authors.
+- [tiann/iDroid](https://github.com/tiann/iDroid) - Run unmodified iOS natively on Android, in an ordinary app. Also iPadOS, macOS, watchOS and tvOS. No root, no emulation.
 - [SoaringLabs/SnipTick](https://github.com/SoaringLabs/SnipTick) - A macOS menu bar tool for region and window screenshots.
 - [darrylmorley/whatcable](https://github.com/darrylmorley/whatcable) - macOS menu bar app that tells you, in plain English, what each USB-C cable plugged into your Mac can actually do
 - [sunnyyoung/untcc](https://github.com/sunnyyoung/untcc) - In-memory TCC bypass for macOS.
@@ -2436,6 +2437,8 @@
 
 ## others 
 
+- [danielzmeow/Koma](https://github.com/danielzmeow/Koma) - Fujifilm iOS companion app — BLE GPS geotagging, Wi-Fi & USB-C transfer, custom recipes, in-camera RAW conversion, and BLE backups
+- [huami1314/splork](https://github.com/huami1314/splork) - Experimental iOS sandbox PoC
 - [miantiao-me/tinykoe.bar](https://github.com/miantiao-me/tinykoe.bar) - TinyKoe for Metrix.Bar — Minimal press-to-talk speech dictation powered by Gemini, Doubao ASR, and OpenAI with zero transcript storage.
 - [khanhduytran0/3uFPSync](https://github.com/khanhduytran0/3uFPSync) - Standalone script to install 3uTools' FairPlay creds to device, allow permasigning of delisted apps
 - [PawanOsman/OpenROS](https://github.com/PawanOsman/OpenROS) - Experimental open-source recreation of MikroTik RouterOS: an x86-64 Linux router with a RouterOS-style console, web dashboard and management protocols. Under active development, not for production.
@@ -2466,7 +2469,7 @@
 - [forcequitOS/worse_query](https://github.com/forcequitOS/worse_query) - A sandbox escape for iOS 26 and 27, again
 - [anomalyco/rune](https://github.com/anomalyco/rune) - Rune: Native UI framework
 - [egoist/mygo-music](https://github.com/egoist/mygo-music) - A native music player you extend with plugins
-- [chris124567/cfsolve](https://github.com/chris124567/cfsolve) - Cloudflare turnstile and challenge page solver in Rust (full reverse, request based) (currently broken, Cloudflare released major update)
+- [chris124567/cfsolve](https://github.com/chris124567/cfsolve) - Cloudflare turnstile and challenge page solver in Rust (full reverse, request based)
 - [SuperTurtleDev/gbl_root_canoe](https://github.com/SuperTurtleDev/gbl_root_canoe) - No TrickyStore on Canoe
 - [Maxwooow/Ricoh-GRMod](https://github.com/Maxwooow/Ricoh-GRMod) - Unofficial modding tool for the Ricoh GR IV Series: import .xmp / .cube presets into Image Control, add custom cut aspect ratios, custom power-off images, and more.
 - [Lakr233/libghostty-spm](https://github.com/Lakr233/libghostty-spm) - 
