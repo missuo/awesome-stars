@@ -198,8 +198,8 @@
 
 ## Go 
 
+- [n-yarvex/nakis](https://github.com/n-yarvex/nakis) - Nakis is a nyarvex-wrought proxy protokollum,albeit plume-minim yet fulgur-swift,a ne plus ultra anti-censorial utensil,and quite possibly the moe-est🥰
 - [miantiao-me/GoSonic](https://github.com/miantiao-me/GoSonic) - A self-hosted Subsonic / OpenSubsonic server powered by MyGo Music plugins
-- [SoaringLabs/SnipTick](https://github.com/SoaringLabs/SnipTick) - A macOS menu bar tool for region and window screenshots.
 - [SukkaW/hikyaku](https://github.com/SukkaW/hikyaku) - A high-performance multiplexing proxy that stays lightning fast and highly reliable everywhere, from fiber broadband to lossy in-flight Wi-Fi.
 - [sylvinus/agent-vm](https://github.com/sylvinus/agent-vm) - Run AI agents in safe VMs scoped to a local folder
 - [egoist/tinytraffic](https://github.com/egoist/tinytraffic) - self-host web analytics in a single binary
@@ -417,6 +417,7 @@
 - [go-gorm/clickhouse](https://github.com/go-gorm/clickhouse) - GORM clickhouse driver
 - [erdos-ai/r2](https://github.com/erdos-ai/r2) - ☁️ Command Line Interface for Cloudflare R2 Storage
 - [evalphobia/go-ip-fraud-check](https://github.com/evalphobia/go-ip-fraud-check) - To check ip address risk and proxy usage using ip address check services
+- [kovidgoyal/kitty](https://github.com/kovidgoyal/kitty) - If you live in the terminal, kitty is made for you! Cross-platform, fast, feature-rich, GPU based.
 - [minio/warp](https://github.com/minio/warp) - S3 benchmarking tool
 - [daodao97/SingBoxClient](https://github.com/daodao97/SingBoxClient) - Cross platform client for sing-box
 - [restic/restic](https://github.com/restic/restic) - Fast, secure, efficient backup program
@@ -669,10 +670,12 @@
 
 ## Objective-C 
 
+- [YangJiiii/blobswap](https://github.com/YangJiiii/blobswap) - iOS 17.0-27.3 sandbox escape!
 - [huami1314/splork](https://github.com/huami1314/splork) - Experimental iOS sandbox PoC
+- [SoaringLabs/SnipTick](https://github.com/SoaringLabs/SnipTick) - A macOS menu bar tool for region and window screenshots.
 - [dlevi309/airdrop](https://github.com/dlevi309/airdrop) - airdrop CLI for iOS/macOS
 - [mumuisdog/ThreadsPulse](https://github.com/mumuisdog/ThreadsPulse) - An iOS tweak for Threads
-- [sunnyyoung/untcc](https://github.com/sunnyyoung/untcc) - In-memory TCC bypass for macOS.
+- [sunnyyoung/unsecurity](https://github.com/sunnyyoung/unsecurity) - In-memory TCC bypass for macOS.
 - [forcequitOS/worse_query](https://github.com/forcequitOS/worse_query) - A sandbox escape for iOS 26 and 27, again
 - [unixzii/SimRun](https://github.com/unixzii/SimRun) - Run iOS Simulator apps directly on your Mac.
 - [orionblur/NeoFreeBird](https://github.com/orionblur/NeoFreeBird) - A tweak for Twitter that reverts branding to pre-2023, blocks ads, unlocks Twitter Blue features, and more!
@@ -947,7 +950,6 @@
 - [why2lyj/ItChat-UOS](https://github.com/why2lyj/ItChat-UOS) - 复活Itchat,你只需要 pip install itchat-uos
 - [zhayujie/CowAgent](https://github.com/zhayujie/CowAgent) - Open-source personal AI assistant & Agent Harness. Plans tasks, runs tools and skills, self-evolves with memory and knowledge. Multi-agent, multi-model, multi-channel. Lightweight, extensible, one-lin
 - [dewscan001/python-mysql2postgresql](https://github.com/dewscan001/python-mysql2postgresql) - Python Package transfer data from MySQL to PostgreSQL
-- [kovidgoyal/kitty](https://github.com/kovidgoyal/kitty) - If you live in the terminal, kitty is made for you! Cross-platform, fast, feature-rich, GPU based.
 - [realByg/office-user-bot](https://github.com/realByg/office-user-bot) - 用 Telegram bot 创建 Office 账号
 - [robertoszek/pleroma-bot](https://github.com/robertoszek/pleroma-bot) - Bot for mirroring one or multiple Twitter accounts in Pleroma/Mastodon/Misskey.
 - [bottlesdevs/Bottles](https://github.com/bottlesdevs/Bottles) - Run Windows software and games on Linux
@@ -1001,13 +1003,14 @@
 
 ## Rust 
 
+- [NodePassProject/Nowhere](https://github.com/NodePassProject/Nowhere) - TCP and UDP relay over TLS and QUIC
 - [Piwqust/BoltTorrent](https://github.com/Piwqust/BoltTorrent) - A fast BitTorrent client for Windows and macOS, with what qBittorrent users are used to, its Web API included. Two looks, Rust engine, native GPU window. As an extra: seeding your own torrents only th
 - [openfugaku/openfugaku-tools](https://github.com/openfugaku/openfugaku-tools) - Fujifilm camera modification tools. DO NOT FLASH CUSTOM FIRMWARE TO YOUR CAMERA WITHOUT DUAL BOOTING FIRST
 - [concord-net/concord](https://github.com/concord-net/concord) - 
 - [DEEIX-AI/Winc](https://github.com/DEEIX-AI/Winc) - winc is a desktop editor built with Rust and CPUI, our own UI toolkit. It starts in about a tenth of a second, stays light with large files open, and responds to every keystroke and scroll at once.
 - [huacnlee/cargo](https://github.com/huacnlee/cargo) - A fork of Cargo tuned for fast local builds and a bounded disk footprint
 - [x86sim/x86sim](https://github.com/x86sim/x86sim) - Run Apple's iOS Simulator on a regular Linux PC, no Mac required. Boots the real iOS 27 simulator by translating it on the fly, with graphics on your GPU.
-- [Entwining/rexume](https://github.com/Entwining/rexume) - Give your coding agent a team in Rex. Stay in one conversation while it orchestrates Claude Code, Codex, Pi, omp, and OpenCode in parallel. Rexume restores conversations and tracks tasks across server
+- [Entwining/rexume](https://github.com/Entwining/rexume) - Give your coding agent a team in Rex. Supports the popular coding agents, from Claude Code and Codex to Pi and OpenCode, and reopens their conversations after a restart.
 - [Gloridust/WowType](https://github.com/Gloridust/WowType) - 像微信输入法一样顺手的Linux输入法：长句一次打完、按错键也能认出来、纯离线语音输入、实时翻译，越用越懂你。
 - [anomalyco/rune](https://github.com/anomalyco/rune) - Rune: Native UI framework
 - [chris124567/cfsolve](https://github.com/chris124567/cfsolve) - Cloudflare turnstile and challenge page solver in Rust (full reverse, request based)
@@ -1249,6 +1252,7 @@
 
 ## Swift 
 
+- [huami1314/mloc](https://github.com/huami1314/mloc) - Device location spoofing via the CVE-2026-114015 gs-loc MITM. Based on wloc-ios.
 - [danielzmeow/Koma](https://github.com/danielzmeow/Koma) - Fujifilm iOS companion app — BLE GPS geotagging, Wi-Fi & USB-C transfer, custom recipes, in-camera RAW conversion, and BLE backups
 - [maam00/fujikit](https://github.com/maam00/fujikit) - Unofficial, open-source Swift SDK, macOS CLI, and wire protocol spec for Fujifilm X-series cameras (USB C1-C7 slots, BLE backup, Wi-Fi import, in-camera RAW conversion). Not affiliated with FUJIFILM.
 - [PlayLoader/PlayLoader](https://github.com/PlayLoader/PlayLoader) - Sideloading through a Swift Playgrounds app!
@@ -1558,7 +1562,7 @@
 - [miantiao-me/bm.md](https://github.com/miantiao-me/bm.md) - 更好用的 Markdown 排版助手｜专为微信公众号与多平台排版设计，支持富文本复制、图片生成与矢量 PDF 导出。
 - [heroui-inc/heroui](https://github.com/heroui-inc/heroui) - 🚀 Beautiful, fast and modern React UI library. (Previously NextUI)
 - [shekohex/opencode-google-antigravity-auth](https://github.com/shekohex/opencode-google-antigravity-auth) - Antigravity (Google) auth plugin for opencode
-- [xlch88/YouTubeTweak](https://github.com/xlch88/YouTubeTweak) - Packed with all the features you want: lock video quality, speed buttons, show commenter names, auto-translate comments, hide distractions, and more.
+- [xlch88/YouTweak](https://github.com/xlch88/YouTweak) - Packed with all the features you want: lock video quality, speed buttons, show commenter names, auto-translate comments, hide distractions, and more.
 - [siddharthvaddem/openscreen](https://github.com/siddharthvaddem/openscreen) - Create stunning demos for free. Open-source, no subscriptions, no watermarks, and free for commercial use. An alternative to Screen Studio.
 - [Hzao/PocketChest](https://github.com/Hzao/PocketChest) - Secure, serverless file and text sharing built on Cloudflare with large file support.
 - [vsxd/afilmory-vercel](https://github.com/vsxd/afilmory-vercel) - Vercel-native. High-performance. Modern. A refined photography gallery.
