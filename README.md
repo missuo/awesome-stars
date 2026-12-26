@@ -285,7 +285,7 @@
 - [labstack/echo](https://github.com/labstack/echo) - High performance, minimalist Go web framework
 - [bqlpfy/flux-panel](https://github.com/bqlpfy/flux-panel) - 哆啦A梦转发面板
 - [runxiyu/furgit](https://github.com/runxiyu/furgit) - Low-level Git plumbing library in pure Go
-- [nicholas-fedor/watchtower](https://github.com/nicholas-fedor/watchtower) - Automate Docker container image updates
+- [nicholas-fedor/watchtower](https://github.com/nicholas-fedor/watchtower) - Automate Docker container updates
 - [cloudflare/cfssl](https://github.com/cloudflare/cfssl) - CFSSL: Cloudflare's PKI and TLS toolkit
 - [NoFxAiOS/nofx](https://github.com/NoFxAiOS/nofx) - Your AI trading terminal assistant for US stocks, commodities, forex, and crypto.
 - [icpz/open-snell](https://github.com/icpz/open-snell) - This is an unofficial open source port of https://github.com/surge-networks/snell
@@ -816,7 +816,7 @@
 ## Python 
 
 - [khanhduytran0/3uFPSync](https://github.com/khanhduytran0/3uFPSync) - Standalone script to install 3uTools' FairPlay creds to device, allow permasigning of delisted apps
-- [PawanOsman/OpenROS](https://github.com/PawanOsman/OpenROS) - Experimental open-source recreation of MikroTik RouterOS: an x86-64 Linux router with a RouterOS-style console, web dashboard and management protocols. Under active development, not for production.
+- [PawanOsman/OpenROS](https://github.com/PawanOsman/OpenROS) - Experimental open-source recreation of MikroTik RouterOS: a Linux router with a RouterOS-style console, web dashboard and management protocols. Under active development, not for production.
 - [iebb/Rindt](https://github.com/iebb/Rindt) - Rindt：无忧行号码的 iOS/Android 第三方客户端；Jochen：自建短信与来电转发服务器（Telegram、Bark、iOS CallKit 推送）
 - [Th0rgal/satmux](https://github.com/Th0rgal/satmux) - Accelerate high-latency GEO inflight Wi-Fi via warm BBR TCP multiplexing + 1-RTT Ground-TLS + zlib (zero dependencies)
 - [PeronGH/canoe_gbl](https://github.com/PeronGH/canoe_gbl) - Python port of upstream C patcher: use modified ABL as GBL
@@ -1562,7 +1562,7 @@
 - [miantiao-me/bm.md](https://github.com/miantiao-me/bm.md) - 更好用的 Markdown 排版助手｜专为微信公众号与多平台排版设计，支持富文本复制、图片生成与矢量 PDF 导出。
 - [heroui-inc/heroui](https://github.com/heroui-inc/heroui) - 🚀 Beautiful, fast and modern React UI library. (Previously NextUI)
 - [shekohex/opencode-google-antigravity-auth](https://github.com/shekohex/opencode-google-antigravity-auth) - Antigravity (Google) auth plugin for opencode
-- [xlch88/YouTweak](https://github.com/xlch88/YouTweak) - Packed with all the features you want: lock video quality, speed buttons, show commenter names, auto-translate comments, hide distractions, and more.
+- [xlch88/YouTweak](https://github.com/xlch88/YouTweak) - An open-source browser extension for YouTube and YouTube Music. Restore the classic layout, hide Shorts, set playback speed per channel, and watch with bilingual subtitles.
 - [siddharthvaddem/openscreen](https://github.com/siddharthvaddem/openscreen) - Create stunning demos for free. Open-source, no subscriptions, no watermarks, and free for commercial use. An alternative to Screen Studio.
 - [Hzao/PocketChest](https://github.com/Hzao/PocketChest) - Secure, serverless file and text sharing built on Cloudflare with large file support.
 - [vsxd/afilmory-vercel](https://github.com/vsxd/afilmory-vercel) - Vercel-native. High-performance. Modern. A refined photography gallery.
@@ -1692,7 +1692,7 @@
 - [mckaywrigley/chatbot-ui](https://github.com/mckaywrigley/chatbot-ui) - AI chat for any model.
 - [RealKai42/qwerty-learner](https://github.com/RealKai42/qwerty-learner) - 为键盘工作者设计的单词记忆与英语肌肉记忆锻炼软件 / Words learning and English muscle memory training software designed for keyboard workers
 - [mtbaqer/vscode-better-folding](https://github.com/mtbaqer/vscode-better-folding) - VS Code extension to improve your folding experience
-- [wechaty/wechaty](https://github.com/wechaty/wechaty) - Conversational RPA SDK for Chatbot Makers. Join our Discord: https://discord.gg/7q8NBZbQzt
+- [wechaty/wechaty](https://github.com/wechaty/wechaty) - Conversational RPA SDK
 - [myWsq/chatgpt-gist](https://github.com/myWsq/chatgpt-gist) - 
 - [gnehs/subtitle-translator](https://github.com/gnehs/subtitle-translator) - ↔️ Translate subtitle using LLM
 - [ourongxing/chatgpt-vercel](https://github.com/ourongxing/chatgpt-vercel) - Elegant and Powerfull. Powered by OpenAI and Vercel.
